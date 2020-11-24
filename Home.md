@@ -2,4 +2,6 @@
 
 **PRACTICE SESSIONS**
 
-[SESION 1](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-1)
+- [SESIÓN 1](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-1)
+
+- [SESIÓN 2](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-2)
