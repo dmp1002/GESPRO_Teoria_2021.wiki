@@ -1,5 +1,7 @@
 # **Wiki de los espléndidos**
 
+***
+
 ![Fiat Multipla GESPRO](https://images-cdn.9gag.com/photo/aO0qEwM_460s.jpg)
 
 ## **Sesiones de teoría**
