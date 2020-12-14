@@ -6,7 +6,7 @@
 
 - [Sesión 1](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-1)
 
-- [Sesión 2]
+- [Sesión 2](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-2)
 
 - [Sesión 3]
 
