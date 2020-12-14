@@ -12,4 +12,4 @@
 
 - [Sesión 4]
 
-- [Sesión 5](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-5)
+- [Sesión 5 - SCUM](https://github.com/dmp1002/GESPRO_Teoria_2021/wiki/Sesi%C3%B3n-5)
