@@ -1,3 +1,4 @@
+# Introducción al modelo SCRUM
 En esta sesión teórica se nos introduce la metodología **SCRUM**.
 
 Esta metodología comparte los principios básicos del desarrollo ágil, que son:
