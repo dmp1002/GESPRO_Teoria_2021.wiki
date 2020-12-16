@@ -51,13 +51,13 @@ Por otro lado, también se usa el método ágil ya que es un modo de desarrollo 
 
 ## CONTROL DE LA EVOLUCIÓN DEL PROYECTO
 ### Tácticas en SCRUM para controlar la evolución:
-- ***Revisión tras cada sprint***: lo más que se tarda en identificar errores, problemas, etc., es la duración de un sprint.
+- **Revisión tras cada sprint**: lo más que se tarda en identificar errores, problemas, etc., es la duración de un sprint.
 
-- ***Desarrollo incremental***: no se trabaja con diseños o abstracciones, sino que al final de cada sprint se tiene un parte del producto operativa.
+- **Desarrollo incremental**: no se trabaja con diseños o abstracciones, sino que al final de cada sprint se tiene un parte del producto operativa.
 
-- ***Desarrollo evolutivo*** (_solapamiento de fases_): se acepta de inicio la inestabilidad, adoptando técnicas de trabajo que permitan la evolución sin degradar la calidad.
+- **Desarrollo evolutivo** (_solapamiento de fases_): se acepta de inicio la inestabilidad, adoptando técnicas de trabajo que permitan la evolución sin degradar la calidad.
 
-- ***Auto-organización***: equipos con margen de decisión suficiente, sin dependencia total en un gestor de proyectos.
+- **Auto-organización**: equipos con margen de decisión suficiente, sin dependencia total en un gestor de proyectos.
 
-- ***Colaboración***: ayuda dentro del equipo de desarrollo en función de las capacidades, no de un rol o un puesto.
+- **Colaboración**: ayuda dentro del equipo de desarrollo en función de las capacidades, no de un rol o un puesto.
 
