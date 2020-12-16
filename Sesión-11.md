@@ -14,7 +14,7 @@
      + Diagrama cartesiano
        - Eje de abscisas -> día del sprint
        - Eje de ordenadas -> trabajo que aún falta por hacer en el sprint
-     +Sencillo de interpretar
+     + Sencillo de interpretar
 
 3. Estimación Póker
    - Historia de usuario
