@@ -10,8 +10,6 @@ El seguimiento y la gestión del proyecto se lleva a cabo a través de 3 reunion
 
 ### Planificación de _sprint_
 
-***RELLENAR***
-
 ### Seguimiento del _sprint_
 - **Reunión ***diaria***, de ***no mas de 15 minutos*****
 
