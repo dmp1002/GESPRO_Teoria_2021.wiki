@@ -9,6 +9,5 @@ Una vez creada la wiki se debe ir añadiendo una página por cada sesión teóri
 
 Esta esta es la primera de todas.
 
-<img align="center" width="200" height="200" src="https://github.com/dmp1002/GESPRO_Teoria_2021/blob/main/pngfind.com-github-png-1375182.png?raw=true">
 
 
